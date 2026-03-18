@@ -1,0 +1,3 @@
+# _authTokenには、Personal access tokens (classic)で、read:packagesをONにしたものを設定してください
+//npm.pkg.github.com/:_authToken=XXXXXX
+@DaisukeAsada:registry=https://npm.pkg.github.com
